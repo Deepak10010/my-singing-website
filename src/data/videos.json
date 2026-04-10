@@ -1,0 +1,42 @@
+[
+  {
+    "id": "video-001",
+    "title": "Midnight Aria — Live at The Beacon",
+    "platform": "youtube",
+    "embedId": "dQw4w9WgXcQ",
+    "thumbnailUrl": "/images/videos/midnight-aria-live.jpg",
+    "date": "2025-11-15",
+    "description": "Live performance from the Beacon Theatre, NYC",
+    "featured": true
+  },
+  {
+    "id": "video-002",
+    "title": "Velvet Shadows — Official Music Video",
+    "platform": "youtube",
+    "embedId": "dQw4w9WgXcQ",
+    "thumbnailUrl": "/images/videos/velvet-shadows-mv.jpg",
+    "date": "2025-09-20",
+    "description": "The official music video for Velvet Shadows, directed by Clara Moon",
+    "featured": true
+  },
+  {
+    "id": "video-003",
+    "title": "Behind the Scenes — Golden Hour Album",
+    "platform": "youtube",
+    "embedId": "dQw4w9WgXcQ",
+    "thumbnailUrl": "/images/videos/bts-golden-hour.jpg",
+    "date": "2025-08-01",
+    "description": "A look inside the making of the Golden Hour album",
+    "featured": false
+  },
+  {
+    "id": "video-004",
+    "title": "Vocal Warm-Up Routine — Tutorial",
+    "platform": "youtube",
+    "embedId": "dQw4w9WgXcQ",
+    "thumbnailUrl": "/images/videos/vocal-warmup.jpg",
+    "date": "2025-06-10",
+    "description": "My daily vocal warm-up routine — perfect for beginners and pros",
+    "featured": false
+  }
+]

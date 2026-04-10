@@ -1,0 +1,75 @@
+[
+  {
+    "id": "prod-001",
+    "slug": "golden-hour-vinyl",
+    "name": "Golden Hour — Vinyl LP",
+    "price": 29.99,
+    "category": "music",
+    "description": "Limited edition 180g vinyl pressing of the debut album. Includes a printed lyric booklet and exclusive poster insert.",
+    "images": ["/images/products/golden-hour-vinyl-1.jpg", "/images/products/golden-hour-vinyl-2.jpg"],
+    "inStock": true,
+    "badge": "New",
+    "variants": [
+      { "id": "var-001", "name": "Black Vinyl", "price": 29.99, "inStock": true },
+      { "id": "var-002", "name": "Gold Vinyl (Limited)", "price": 39.99, "inStock": true }
+    ]
+  },
+  {
+    "id": "prod-002",
+    "slug": "nocturne-cd",
+    "name": "Nocturne — CD",
+    "price": 14.99,
+    "category": "music",
+    "description": "The Nocturne album on CD with jewel case packaging and 16-page booklet.",
+    "images": ["/images/products/nocturne-cd-1.jpg"],
+    "inStock": true
+  },
+  {
+    "id": "prod-003",
+    "slug": "signature-tee",
+    "name": "Signature Logo Tee",
+    "price": 35.00,
+    "category": "apparel",
+    "description": "Soft cotton tee with the Deepak Doddera signature logo in metallic gold print.",
+    "images": ["/images/products/signature-tee-1.jpg", "/images/products/signature-tee-2.jpg"],
+    "inStock": true,
+    "variants": [
+      { "id": "var-010", "name": "S", "price": 35.00, "inStock": true },
+      { "id": "var-011", "name": "M", "price": 35.00, "inStock": true },
+      { "id": "var-012", "name": "L", "price": 35.00, "inStock": true },
+      { "id": "var-013", "name": "XL", "price": 35.00, "inStock": false }
+    ]
+  },
+  {
+    "id": "prod-004",
+    "slug": "golden-hour-poster",
+    "name": "Golden Hour Tour Poster",
+    "price": 20.00,
+    "category": "accessories",
+    "description": "18×24 art print of the Golden Hour tour poster. Printed on heavyweight matte paper.",
+    "images": ["/images/products/tour-poster-1.jpg"],
+    "inStock": true,
+    "badge": "Popular"
+  },
+  {
+    "id": "prod-005",
+    "slug": "vocal-warmup-guide",
+    "name": "Vocal Warm-Up Digital Guide",
+    "price": 9.99,
+    "category": "digital",
+    "description": "A comprehensive PDF guide with 30 vocal warm-up exercises, audio examples, and practice schedules.",
+    "images": ["/images/products/vocal-guide-1.jpg"],
+    "inStock": true
+  },
+  {
+    "id": "prod-006",
+    "slug": "enamel-pin-set",
+    "name": "Enamel Pin Set",
+    "price": 15.00,
+    "category": "accessories",
+    "description": "Set of 3 enamel pins featuring the Golden Hour moon, a microphone, and the DD monogram.",
+    "images": ["/images/products/enamel-pins-1.jpg"],
+    "inStock": false,
+    "badge": "Sold Out"
+  }
+]

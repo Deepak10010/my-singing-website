@@ -1,0 +1,17 @@
+{
+  "artistName": "Deepak Doddera",
+  "tagline": "Where soul meets stage",
+  "email": "contact@deepakdoddera.com",
+  "social": {
+    "instagram": "https://instagram.com/deepakdoddera",
+    "youtube": "https://youtube.com/@deepakdoddera",
+    "spotify": "https://open.spotify.com/artist/example",
+    "tiktok": "https://tiktok.com/@deepakdoddera",
+    "facebook": "https://facebook.com/deepakdoddera"
+  },
+  "heroImage": "/images/hero/main.jpg",
+  "heroCta": {
+    "text": "Listen Now",
+    "href": "/music"
+  }
+}

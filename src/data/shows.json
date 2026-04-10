@@ -1,0 +1,46 @@
+[
+  {
+    "id": "show-001",
+    "title": "An Evening with Deepak",
+    "date": "2026-05-20T20:00:00",
+    "venue": "The Blue Note",
+    "city": "New York, NY",
+    "ticketUrl": "https://example.com/tickets/blue-note",
+    "price": "$45 – $85",
+    "status": "on-sale",
+    "description": "An intimate evening of jazz standards and originals"
+  },
+  {
+    "id": "show-002",
+    "title": "Golden Hour Tour",
+    "date": "2026-06-14T19:30:00",
+    "venue": "The Wiltern",
+    "city": "Los Angeles, CA",
+    "ticketUrl": "https://example.com/tickets/wiltern",
+    "price": "$55 – $120",
+    "status": "on-sale",
+    "description": "Full band performance featuring the complete Golden Hour album"
+  },
+  {
+    "id": "show-003",
+    "title": "Summer Jazz Festival",
+    "date": "2026-07-08T18:00:00",
+    "venue": "Grant Park",
+    "city": "Chicago, IL",
+    "ticketUrl": "https://example.com/tickets/jazz-fest",
+    "price": "Free",
+    "status": "free",
+    "description": "Headlining the Summer Jazz Festival main stage"
+  },
+  {
+    "id": "show-004",
+    "title": "Nocturne Album Release",
+    "date": "2026-04-05T20:00:00",
+    "venue": "Carnegie Hall",
+    "city": "New York, NY",
+    "ticketUrl": "",
+    "price": "$75 – $200",
+    "status": "sold-out",
+    "description": "The sold-out album release concert for Nocturne"
+  }
+]

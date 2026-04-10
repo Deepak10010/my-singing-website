@@ -1,0 +1,50 @@
+[
+  {
+    "id": "class-001",
+    "name": "Vocal Foundations",
+    "dayOfWeek": "Tuesday",
+    "time": "6:00 PM – 7:30 PM",
+    "location": "Studio 42, Manhattan",
+    "level": "Beginner",
+    "description": "Breath control, pitch accuracy, and vocal warm-up techniques for those just starting their vocal journey.",
+    "registrationUrl": "https://example.com/register/vocal-foundations",
+    "spotsAvailable": 5,
+    "price": "$30/session"
+  },
+  {
+    "id": "class-002",
+    "name": "Jazz Vocal Improv",
+    "dayOfWeek": "Thursday",
+    "time": "7:00 PM – 8:30 PM",
+    "location": "Studio 42, Manhattan",
+    "level": "Intermediate",
+    "description": "Explore scat singing, modal improvisation, and jazz phrasing with live piano accompaniment.",
+    "registrationUrl": "https://example.com/register/jazz-improv",
+    "spotsAvailable": 3,
+    "price": "$45/session"
+  },
+  {
+    "id": "class-003",
+    "name": "Performance Masterclass",
+    "dayOfWeek": "Saturday",
+    "time": "10:00 AM – 12:00 PM",
+    "location": "The Rehearsal Loft, Brooklyn",
+    "level": "Advanced",
+    "description": "Stage presence, microphone technique, and audience connection. Perform and receive detailed feedback.",
+    "registrationUrl": "https://example.com/register/masterclass",
+    "spotsAvailable": 8,
+    "price": "$60/session"
+  },
+  {
+    "id": "class-004",
+    "name": "Songwriting Workshop",
+    "dayOfWeek": "Sunday",
+    "time": "2:00 PM – 4:00 PM",
+    "location": "Online (Zoom)",
+    "level": "All Levels",
+    "description": "Lyrics, melody, and arrangement — bring your ideas and leave with a finished song draft.",
+    "registrationUrl": "https://example.com/register/songwriting",
+    "spotsAvailable": 15,
+    "price": "$25/session"
+  }
+]

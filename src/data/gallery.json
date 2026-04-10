@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gal-001",
+    "src": "/images/gallery/beacon-theatre-live.jpg",
+    "alt": "Deepak performing at The Beacon Theatre under golden stage lights",
+    "category": "performance",
+    "caption": "Live at The Beacon Theatre, NYC",
+    "date": "2025-11-15",
+    "featured": true
+  },
+  {
+    "id": "gal-002",
+    "src": "/images/gallery/jazz-fest-main-stage.jpg",
+    "alt": "Deepak on the main stage at Summer Jazz Festival, Chicago",
+    "category": "performance",
+    "caption": "Summer Jazz Festival — Main Stage",
+    "date": "2025-07-08",
+    "featured": true
+  },
+  {
+    "id": "gal-003",
+    "src": "/images/gallery/studio-session-golden-hour.jpg",
+    "alt": "Recording session for the Golden Hour album",
+    "category": "studio",
+    "caption": "Golden Hour recording sessions",
+    "date": "2025-03-20",
+    "featured": true
+  },
+  {
+    "id": "gal-004",
+    "src": "/images/gallery/wiltern-soundcheck.jpg",
+    "alt": "Deepak during soundcheck at The Wiltern, Los Angeles",
+    "category": "backstage",
+    "caption": "Soundcheck at The Wiltern, LA",
+    "date": "2025-06-14",
+    "featured": false
+  },
+  {
+    "id": "gal-005",
+    "src": "/images/gallery/carnegie-hall-crowd.jpg",
+    "alt": "Sold-out crowd at the Nocturne album release, Carnegie Hall",
+    "category": "performance",
+    "caption": "Nocturne Album Release — Carnegie Hall",
+    "date": "2024-10-05",
+    "featured": true
+  },
+  {
+    "id": "gal-006",
+    "src": "/images/gallery/press-portrait-bw.jpg",
+    "alt": "Black and white press portrait of Deepak",
+    "category": "press",
+    "caption": "Press portrait, 2025",
+    "date": "2025-01-10",
+    "featured": false
+  },
+  {
+    "id": "gal-007",
+    "src": "/images/gallery/backstage-blue-note.jpg",
+    "alt": "Deepak warming up backstage at The Blue Note",
+    "category": "backstage",
+    "caption": "Backstage at The Blue Note",
+    "date": "2025-09-22",
+    "featured": false
+  },
+  {
+    "id": "gal-008",
+    "src": "/images/gallery/vocal-class-group.jpg",
+    "alt": "Deepak leading a vocal masterclass with students",
+    "category": "studio",
+    "caption": "Performance Masterclass, Brooklyn",
+    "date": "2025-08-15",
+    "featured": false
+  }
+]

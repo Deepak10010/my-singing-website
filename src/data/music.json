@@ -1,0 +1,62 @@
+[
+  {
+    "id": "track-001",
+    "title": "Midnight Aria",
+    "album": "Golden Hour",
+    "duration": 234,
+    "audioSrc": "/audio/midnight-aria.mp3",
+    "coverImage": "/images/music/golden-hour-cover.jpg",
+    "year": 2025,
+    "featured": true
+  },
+  {
+    "id": "track-002",
+    "title": "Velvet Shadows",
+    "album": "Golden Hour",
+    "duration": 198,
+    "audioSrc": "/audio/velvet-shadows.mp3",
+    "coverImage": "/images/music/golden-hour-cover.jpg",
+    "year": 2025,
+    "featured": true
+  },
+  {
+    "id": "track-003",
+    "title": "Ember & Silk",
+    "album": "Golden Hour",
+    "duration": 267,
+    "audioSrc": "/audio/ember-and-silk.mp3",
+    "coverImage": "/images/music/golden-hour-cover.jpg",
+    "year": 2025,
+    "featured": false
+  },
+  {
+    "id": "track-004",
+    "title": "Chandelier Dreams",
+    "album": "Nocturne",
+    "duration": 312,
+    "audioSrc": "/audio/chandelier-dreams.mp3",
+    "coverImage": "/images/music/nocturne-cover.jpg",
+    "year": 2024,
+    "featured": false
+  },
+  {
+    "id": "track-005",
+    "title": "The Last Encore",
+    "album": "Nocturne",
+    "duration": 285,
+    "audioSrc": "/audio/the-last-encore.mp3",
+    "coverImage": "/images/music/nocturne-cover.jpg",
+    "year": 2024,
+    "featured": true
+  },
+  {
+    "id": "track-006",
+    "title": "Whisper in Gold",
+    "album": "Nocturne",
+    "duration": 210,
+    "audioSrc": "/audio/whisper-in-gold.mp3",
+    "coverImage": "/images/music/nocturne-cover.jpg",
+    "year": 2024,
+    "featured": false
+  }
+]

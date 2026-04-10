@@ -1,0 +1,20 @@
+{
+  "headline": "The Voice Behind the Music",
+  "bio": [
+    "Deepak Doddera grew up surrounded by music in a small town where every gathering ended with someone singing. By age twelve, he was performing at local venues, and by eighteen, he had moved to New York City to chase a dream that felt larger than life.",
+    "After years of honing his craft in jazz clubs, open mics, and recording studios, Deepak released his debut album 'Nocturne' — a collection of originals that blended jazz, soul, and contemporary pop into something unmistakably his own.",
+    "His follow-up album 'Golden Hour' earned critical acclaim and a loyal following of listeners who connect with his warm, emotive vocal style. When he's not on stage, Deepak teaches vocal classes and songwriting workshops, sharing the techniques and passion that fuel his own artistry.",
+    "Deepak believes that music is a conversation — between artist and audience, between tradition and innovation, between silence and sound. Every performance is an invitation to listen, feel, and connect."
+  ],
+  "photos": [
+    { "src": "/images/about/portrait-1.jpg", "alt": "Deepak performing on stage under golden lights" },
+    { "src": "/images/about/portrait-2.jpg", "alt": "Deepak in the recording studio" }
+  ],
+  "achievements": [
+    "Critically acclaimed debut album 'Nocturne'",
+    "Golden Hour — featured in Rolling Stone's 'Albums to Watch'",
+    "Over 2 million streams across platforms",
+    "Headlined Summer Jazz Festival, Chicago",
+    "Vocal instructor with 200+ students trained"
+  ]
+}

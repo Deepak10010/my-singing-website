@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list:*)",
+      "Bash(npx next:*)",
+      "Bash(npm --version)",
+      "WebSearch",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)",
+      "Bash(powershell -Command \"Get-PSDrive C | Select-Object Used,Free | Format-List\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}
