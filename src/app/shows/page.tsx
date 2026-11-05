@@ -8,7 +8,7 @@ import { formatDate, formatTime } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Shows",
-  description: "View upcoming live performances and concert dates for Deepak Doddera.",
+  description: "Live performances by Deepak Doddera, from Auckland to Eindhoven, and how to book him.",
 };
 
 export default function ShowsPage() {
@@ -17,7 +17,7 @@ export default function ShowsPage() {
   );
   const now = new Date();
   const upcoming = shows.filter((s) => new Date(s.date) >= now);
-  const past = shows.filter((s) => new Date(s.date) < now);
+  const past = shows.filter((s) => new Date(s.date) < now).reverse();
 
   return (
     <section className="py-24">
@@ -26,6 +26,21 @@ export default function ShowsPage() {
           title="Live Shows"
           subtitle="Upcoming performances and past events"
         />
+
+        {upcoming.length === 0 && (
+          <div className="mb-16 rounded-xl border border-gold-700/40 bg-surface-900 p-8 text-center">
+            <h3 className="font-display text-xl font-semibold text-gold-400">
+              No upcoming dates announced
+            </h3>
+            <p className="mx-auto mt-2 max-w-md text-sm text-cream-200">
+              Deepak performs at concerts, cultural festivals and private events
+              across the Netherlands and Europe. Get in touch to book him.
+            </p>
+            <div className="mt-6">
+              <Button href="/contact">Book Deepak</Button>
+            </div>
+          </div>
+        )}
 
         {upcoming.length > 0 && (
           <div className="mb-16">
@@ -105,7 +120,7 @@ export default function ShowsPage() {
               {past.map((show) => (
                 <div
                   key={show.id}
-                  className="flex flex-col gap-2 rounded-lg bg-surface-800/50 px-6 py-4 opacity-70 sm:flex-row sm:items-center sm:justify-between"
+                  className="flex flex-col gap-2 rounded-lg bg-surface-800/60 px-6 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
                 >
                   <div>
                     <h4 className="font-medium text-cream-100">
@@ -113,10 +128,26 @@ export default function ShowsPage() {
                     </h4>
                     <p className="text-sm text-cream-200/60">
                       {show.venue} &middot; {show.city} &middot;{" "}
-                      {formatDate(show.date)}
+                      {show.dateLabel ?? formatDate(show.date)}
                     </p>
+                    {show.description && (
+                      <p className="mt-1 text-sm text-cream-200/80">
+                        {show.description}
+                      </p>
+                    )}
                   </div>
-                  <Badge text={show.status} variant={show.status} />
+                  {show.ticketUrl ? (
+                    <a
+                      href={show.ticketUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="shrink-0 text-sm text-gold-400 underline-offset-4 hover:text-gold-300 hover:underline"
+                    >
+                      Details
+                    </a>
+                  ) : (
+                    <Badge text={show.status} variant={show.status} />
+                  )}
                 </div>
               ))}
             </div>

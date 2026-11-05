@@ -1,20 +1,220 @@
 {
-  "headline": "The Voice Behind the Music",
+  "headline": "The Voice Behind the Songs",
+  "subtitle": "Playback singer · Live performer · Kannada · Tamil · Telugu",
   "bio": [
-    "Deepak Doddera grew up surrounded by music in a small town where every gathering ended with someone singing. By age twelve, he was performing at local venues, and by eighteen, he had moved to New York City to chase a dream that felt larger than life.",
-    "After years of honing his craft in jazz clubs, open mics, and recording studios, Deepak released his debut album 'Nocturne' — a collection of originals that blended jazz, soul, and contemporary pop into something unmistakably his own.",
-    "His follow-up album 'Golden Hour' earned critical acclaim and a loyal following of listeners who connect with his warm, emotive vocal style. When he's not on stage, Deepak teaches vocal classes and songwriting workshops, sharing the techniques and passion that fuel his own artistry.",
-    "Deepak believes that music is a conversation — between artist and audience, between tradition and innovation, between silence and sound. Every performance is an invitation to listen, feel, and connect."
+    "Deepak Doddera is a Bengaluru-born playback singer whose voice runs through more than 50 film songs across Kannada, Tamil and Telugu cinema. His film career began in 2010 with songs such as \"Ondu Sanna Aase\" from Krishnan Love Story. Since then he has recorded for composers including Vijay Antony, Simon K. King, Anup Bhandari, Amit Anand and Charan Raj.",
+    "In Tamil he sang the male version of \"Nenjorathil\" from Pichaikkaran (2016) and \"Mudhal Mazhai Kaalam\" from Ainthu Ainthu Ainthu (2013). His Kannada credits include Gultoo, Rajaratha, Ondu Motteya Kathe, Godhi Banna Sadharana Mykattu, Katheyondu Shuruvagide, Londonalli Lambodara, Mahira and many more.",
+    "On stage, Deepak was lead vocalist for the Bengaluru fusion act Bryden-Parth and performed more than a thousand shows with them. He has shared a stage with Sonu Nigam, won the Voice of Bangalore title and sang on Zee Kannada's Saregamapa in 2009. He trained in Western classical vocals under Neecia Majolly.",
+    "Now based in the Netherlands, he still performs live. Recent stages range from the New Zealand Kannada Koota's 25th-anniversary celebration in Auckland to Ek Sur in Den Haag with the choir Zangam and The Rhythms of India at Muziekgebouw Eindhoven. He has also performed Dutch pop, with a cover of Nielson's \"Sexy als ik dans\"."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "Netherlands (formerly Bengaluru, India)"
+    },
+    {
+      "label": "Active since",
+      "value": "2010"
+    },
+    {
+      "label": "Sings in",
+      "value": "Kannada, Tamil, Telugu, Tulu, Hindi"
+    },
+    {
+      "label": "Training",
+      "value": "Western classical vocals with Neecia Majolly"
+    },
+    {
+      "label": "Band",
+      "value": "Bryden-Parth (former lead vocalist)"
+    }
+  ],
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Film songs"
+    },
+    {
+      "value": "35+",
+      "label": "Films"
+    },
+    {
+      "value": "1,000+",
+      "label": "Live shows"
+    },
+    {
+      "value": "4",
+      "label": "Film industries"
+    }
   ],
   "photos": [
-    { "src": "/images/about/portrait-1.jpg", "alt": "Deepak performing on stage under golden lights" },
-    { "src": "/images/about/portrait-2.jpg", "alt": "Deepak in the recording studio" }
+    {
+      "src": "/images/about/portrait-1.jpg",
+      "alt": "Deepak performing on stage under golden lights"
+    },
+    {
+      "src": "/images/about/portrait-2.jpg",
+      "alt": "Deepak in the recording studio"
+    }
   ],
   "achievements": [
-    "Critically acclaimed debut album 'Nocturne'",
-    "Golden Hour — featured in Rolling Stone's 'Albums to Watch'",
-    "Over 2 million streams across platforms",
-    "Headlined Summer Jazz Festival, Chicago",
-    "Vocal instructor with 200+ students trained"
+    "50+ film songs across Kannada, Tamil and Telugu cinema",
+    "\"Nenjorathil\" (Male) in Pichaikkaran, music by Vijay Antony",
+    "Former lead vocalist of Bryden-Parth, with 1,000+ shows worldwide",
+    "Shared the stage with Sonu Nigam",
+    "Winner, Voice of Bangalore",
+    "Sang on Zee Kannada's Saregamapa (2009)"
+  ],
+  "bands": [
+    {
+      "name": "Bryden-Parth",
+      "role": "Lead vocalist (former)",
+      "description": "Bengaluru act led by Bryden Lewis and Parth Chandiramani that blends Western and Indian classical music. Deepak fronted the band live for more than 1,000 shows worldwide and sings lead on their Bryden-Parth Sessions mashup of \"Gerua\" and \"Kabira\"."
+    },
+    {
+      "name": "Mankutimma project",
+      "role": "Vocalist · 2021",
+      "description": "A musical take on D. V. Gundappa's verses (\"Pari Pariya\" and \"Yeshtu Nee\"), recorded with Ramanujan MK, Hriday Goswami, Bryden Lewis and Tony Das."
+    }
+  ],
+  "collaborators": {
+    "Music directors": [
+      "Vijay Antony",
+      "Simon K. King",
+      "Anup Bhandari",
+      "Amit Anand",
+      "Charan Raj",
+      "Midhun Mukundan",
+      "Sachin Warrier",
+      "Manikanth Kadri",
+      "V. Sridhar",
+      "Vasuki Vaibhav"
+    ],
+    "Co-singers": [
+      "Shashank",
+      "Eesha Suchi",
+      "Anuradha Bhat",
+      "Apoorva Sridhar",
+      "Saindhavi",
+      "Sangeetha Ravindranath",
+      "Anoop Ramaswamy Kashyap",
+      "Siddharth Kamath",
+      "Judah Sandhy",
+      "Airaa Udupi",
+      "Sheeba Truman",
+      "Deepashri Pranav"
+    ],
+    "Shared the stage with": [
+      "Sonu Nigam",
+      "Bryden Lewis",
+      "Parth Chandiramani",
+      "The Choral Riff",
+      "Zangam choir",
+      "Kerala Rockers",
+      "Indushree Raveendra"
+    ]
+  },
+  "stages": [
+    {
+      "date": "2024-12-15",
+      "title": "The Rhythms of India",
+      "venue": "M by Muziekgebouw Eindhoven",
+      "city": "Eindhoven, Netherlands",
+      "note": "Wrap Up The Year × Sanskriti & Sanskar Foundation, alongside Mahesh Vallabh Pandey, Sandip Bhattacharya & Ashok Pathak, Kerala Rockers and DJ-Mous."
+    },
+    {
+      "date": "2023-11-01",
+      "dateLabel": "Nov 2023",
+      "title": "Ek Sur with choir Zangam",
+      "venue": "Ek Sur concert",
+      "city": "Den Haag, Netherlands",
+      "note": "Performed Jagjit Singh's \"Jhuki Jhuki Si Nazar\" with Tammo Heikens on sitar, Aura Rascon on bansuri and Marian Fricke on keys."
+    },
+    {
+      "date": "2019-04-27",
+      "title": "NZ Kannada Koota 25th Anniversary",
+      "venue": "Avondale College Auditorium",
+      "city": "Auckland, New Zealand",
+      "note": "Deepak's first New Zealand show, on the same bill as ventriloquist Indushree Raveendra."
+    },
+    {
+      "date": null,
+      "title": "Bryden-Parth live",
+      "venue": "Venues across India and abroad",
+      "city": "Worldwide",
+      "note": "More than 1,000 shows as the band's lead vocalist."
+    }
+  ],
+  "listen": [
+    {
+      "label": "Spotify",
+      "href": "https://open.spotify.com/artist/0SGmikcgmj4djshtt85Nh0"
+    },
+    {
+      "label": "JioSaavn",
+      "href": "https://www.jiosaavn.com/artist/deepak-doddera-songs/3nS41HC0DZc_"
+    },
+    {
+      "label": "Apple Music",
+      "href": "https://music.apple.com/us/artist/deepak-doddera/518060273"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@deepakdoddera"
+    },
+    {
+      "label": "SoundCloud",
+      "href": "https://soundcloud.com/deepakdodderaofficial"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://instagram.com/deepakdoddera"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/deepakdoddera"
+    },
+    {
+      "label": "IMDb",
+      "href": "https://www.imdb.com/name/nm5889100/"
+    },
+    {
+      "label": "Moviebuff",
+      "href": "https://www.moviebuff.com/deepak-doddera"
+    }
+  ],
+  "sources": [
+    {
+      "label": "JioSaavn artist catalogue (song credits)",
+      "href": "https://www.jiosaavn.com/artist/deepak-doddera-songs/3nS41HC0DZc_"
+    },
+    {
+      "label": "Moviebuff filmography (26 playback credits)",
+      "href": "https://www.moviebuff.com/deepak-doddera"
+    },
+    {
+      "label": "Apple Music discography",
+      "href": "https://music.apple.com/us/artist/deepak-doddera/518060273"
+    },
+    {
+      "label": "Deepak Doddera on YouTube (Saregamapa 2009, Bryden-Parth Sessions, Ek Sur)",
+      "href": "https://www.youtube.com/@deepakdoddera"
+    },
+    {
+      "label": "Spotify artist page",
+      "href": "https://open.spotify.com/artist/0SGmikcgmj4djshtt85Nh0"
+    },
+    {
+      "label": "MgE Eindhoven – The Rhythms of India (artist bio)",
+      "href": "https://mge.nl/en/agenda/the-rhythms-of-india/"
+    },
+    {
+      "label": "Indian Newslink NZ – Auckland show, April 2019",
+      "href": "https://indiannewslink.co.nz/?p=49586"
+    },
+    {
+      "label": "Rolling Stone India – Bryden-Parth",
+      "href": "https://rollingstoneindia.com/bryden-parth-chameleon-world-album-interview-benny-dayal-songs"
+    }
   ]
 }

@@ -41,7 +41,7 @@ export function useAudioPlayer(tracks: Track[]): UseAudioPlayerReturn {
   // Load new track source when index changes
   useEffect(() => {
     const audio = audioRef.current;
-    if (!audio || !currentTrack) return;
+    if (!audio || !currentTrack?.audioSrc) return;
 
     audio.src = currentTrack.audioSrc;
     audio.load();

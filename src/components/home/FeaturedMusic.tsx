@@ -11,14 +11,17 @@ export function FeaturedMusic() {
     <section className="py-24">
       <Container>
         <SectionHeading
-          title="Latest Music"
-          subtitle="Listen to featured tracks from the latest releases"
+          title="Popular Songs"
+          subtitle="Fan favourites from Kannada and Tamil cinema"
         />
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {tracks.map((track) => (
-            <div
+            <a
               key={track.id}
+              href={track.listenUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center gap-4 rounded-xl bg-surface-800 p-4 transition-all duration-300 hover:bg-surface-700"
             >
               <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-lg bg-surface-700 group-hover:bg-gold-500/20">
@@ -39,12 +42,14 @@ export function FeaturedMusic() {
                 <h3 className="truncate text-sm font-semibold text-cream-50">
                   {track.title}
                 </h3>
-                <p className="text-xs text-cream-200">{track.album}</p>
+                <p className="truncate text-xs text-cream-200">
+                  {track.album} · {track.year}
+                </p>
               </div>
               <span className="text-xs text-cream-200/60">
                 {formatDuration(track.duration)}
               </span>
-            </div>
+            </a>
           ))}
         </div>
 

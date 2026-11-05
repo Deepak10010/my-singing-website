@@ -38,7 +38,7 @@ export function HeroSection() {
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center animate-fade-in">
           <Button href={site.heroCta.href}>{site.heroCta.text}</Button>
           <Button variant="secondary" href="/shows">
-            Upcoming Shows
+            Live Shows
           </Button>
         </div>
       </div>

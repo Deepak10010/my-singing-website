@@ -1,59 +1,84 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getVideos } from "@/lib/data";
-import { formatDate } from "@/lib/utils";
+import { VideoCard } from "@/components/videos/VideoCard";
+import { getSiteMetadata, getVideos } from "@/lib/data";
+import type { Video } from "@/types/video";
 
 export const metadata: Metadata = {
   title: "Videos",
-  description: "Watch live performances, music videos, and behind-the-scenes content from Deepak Doddera.",
+  description:
+    "Film song videos, live performances, covers and TV appearances by Deepak Doddera.",
 };
 
-function getEmbedUrl(platform: string, embedId: string): string {
-  if (platform === "vimeo") {
-    return `https://player.vimeo.com/video/${embedId}`;
-  }
-  return `https://www.youtube.com/embed/${embedId}`;
+const SECTIONS: { category: Video["category"]; title: string; subtitle: string }[] = [
+  {
+    category: "performance",
+    title: "Live, Covers & TV",
+    subtitle: "From Saregamapa in 2009 to stages in the Netherlands",
+  },
+  {
+    category: "film",
+    title: "Official Song Videos",
+    subtitle: "Film and album songs featuring Deepak's voice",
+  },
+];
+
+function byFeaturedThenNewest(a: Video, b: Video) {
+  if (a.featured !== b.featured) return a.featured ? -1 : 1;
+  return new Date(b.date).getTime() - new Date(a.date).getTime();
 }
 
 export default function VideosPage() {
   const videos = getVideos();
+  const youtube = getSiteMetadata().social.youtube;
 
   return (
     <section className="py-24">
       <Container>
         <SectionHeading
           title="Videos"
-          subtitle="Live performances, music videos, and more"
+          subtitle="Live performances, covers and film songs"
         />
 
-        <div className="grid gap-8 md:grid-cols-2">
-          {videos.map((video) => (
-            <div
-              key={video.id}
-              className="overflow-hidden rounded-xl bg-surface-800"
-            >
-              <div className="relative aspect-video">
-                <iframe
-                  src={getEmbedUrl(video.platform, video.embedId)}
-                  title={video.title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  className="absolute inset-0 h-full w-full"
-                />
+        {SECTIONS.map((section, sectionIndex) => {
+          const items = videos
+            .filter((v) => v.category === section.category)
+            .sort(byFeaturedThenNewest);
+          if (items.length === 0) return null;
+          return (
+            <div key={section.category} className="mb-20 last:mb-0">
+              <div className="mb-8">
+                <h3 className="font-display text-2xl font-bold text-cream-50">
+                  {section.title}
+                </h3>
+                <p className="mt-1 text-sm text-cream-200">{section.subtitle}</p>
               </div>
-              <div className="p-5">
-                <h3 className="font-semibold text-cream-50">{video.title}</h3>
-                <p className="mt-1 text-sm text-cream-200">
-                  {video.description}
-                </p>
-                <p className="mt-2 text-xs text-cream-200/60">
-                  {formatDate(video.date)}
-                </p>
+              <div className="grid gap-8 md:grid-cols-2">
+                {items.map((video, i) => (
+                  <VideoCard
+                    key={video.id}
+                    video={video}
+                    priority={sectionIndex === 0 && i < 2}
+                  />
+                ))}
               </div>
             </div>
-          ))}
-        </div>
+          );
+        })}
+
+        {youtube && (
+          <p className="mt-16 text-center">
+            <a
+              href={youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block rounded-full border border-gold-500/50 px-6 py-2.5 text-sm font-medium text-gold-300 transition-colors hover:bg-gold-500 hover:text-surface-950"
+            >
+              More on YouTube
+            </a>
+          </p>
+        )}
       </Container>
     </section>
   );

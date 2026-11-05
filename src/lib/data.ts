@@ -5,6 +5,7 @@ import classesData from "@/data/classes.json";
 import productsData from "@/data/products.json";
 import aboutData from "@/data/about.json";
 import galleryData from "@/data/gallery.json";
+import filmographyData from "@/data/filmography.json";
 import siteData from "@/data/site.json";
 import type { Track } from "@/types/music";
 import type { Video } from "@/types/video";
@@ -13,6 +14,7 @@ import type { ClassSession } from "@/types/class";
 import type { Product } from "@/types/product";
 import type { GalleryImage } from "@/types/gallery";
 import type { SiteMetadata } from "@/types/site";
+import type { ArtistProfile, Filmography } from "@/types/profile";
 
 export function getSiteMetadata(): SiteMetadata {
   return siteData as SiteMetadata;
@@ -57,8 +59,12 @@ export function getProductBySlug(slug: string): Product | undefined {
   return getProducts().find((p) => p.slug === slug);
 }
 
-export function getAbout() {
-  return aboutData;
+export function getAbout(): ArtistProfile {
+  return aboutData as ArtistProfile;
+}
+
+export function getFilmography(): Filmography {
+  return filmographyData as Filmography;
 }
 
 export function getGalleryImages(): GalleryImage[] {

@@ -1,46 +1,36 @@
 [
   {
-    "id": "show-001",
-    "title": "An Evening with Deepak",
-    "date": "2026-05-20T20:00:00",
-    "venue": "The Blue Note",
-    "city": "New York, NY",
-    "ticketUrl": "https://example.com/tickets/blue-note",
-    "price": "$45 – $85",
-    "status": "on-sale",
-    "description": "An intimate evening of jazz standards and originals"
+    "id": "show-2024-eindhoven",
+    "title": "The Rhythms of India",
+    "date": "2024-12-15T14:00:00",
+    "venue": "M by Muziekgebouw Eindhoven",
+    "city": "Eindhoven, Netherlands",
+    "ticketUrl": "https://mge.nl/en/agenda/the-rhythms-of-india/",
+    "price": "",
+    "status": "past",
+    "description": "Wrap Up The Year × Sanskriti & Sanskar Foundation, with Mahesh Vallabh Pandey, Sandip Bhattacharya & Ashok Pathak, Kerala Rockers and DJ-Mous."
   },
   {
-    "id": "show-002",
-    "title": "Golden Hour Tour",
-    "date": "2026-06-14T19:30:00",
-    "venue": "The Wiltern",
-    "city": "Los Angeles, CA",
-    "ticketUrl": "https://example.com/tickets/wiltern",
-    "price": "$55 – $120",
-    "status": "on-sale",
-    "description": "Full band performance featuring the complete Golden Hour album"
+    "id": "show-2023-den-haag",
+    "title": "Ek Sur with choir Zangam",
+    "date": "2023-11-01T00:00:00",
+    "dateLabel": "November 2023",
+    "venue": "Ek Sur",
+    "city": "Den Haag, Netherlands",
+    "ticketUrl": "https://www.youtube.com/watch?v=TgtVfO_5i28",
+    "price": "",
+    "status": "past",
+    "description": "Performed Jagjit Singh's \"Jhuki Jhuki Si Nazar\" with Tammo Heikens (sitar, guitar), Aura Rascon (bansuri) and Marian Fricke (keys)."
   },
   {
-    "id": "show-003",
-    "title": "Summer Jazz Festival",
-    "date": "2026-07-08T18:00:00",
-    "venue": "Grant Park",
-    "city": "Chicago, IL",
-    "ticketUrl": "https://example.com/tickets/jazz-fest",
-    "price": "Free",
-    "status": "free",
-    "description": "Headlining the Summer Jazz Festival main stage"
-  },
-  {
-    "id": "show-004",
-    "title": "Nocturne Album Release",
-    "date": "2026-04-05T20:00:00",
-    "venue": "Carnegie Hall",
-    "city": "New York, NY",
-    "ticketUrl": "",
-    "price": "$75 – $200",
-    "status": "sold-out",
-    "description": "The sold-out album release concert for Nocturne"
+    "id": "show-2019-auckland",
+    "title": "NZ Kannada Koota 25th Anniversary",
+    "date": "2019-04-27T18:00:00",
+    "venue": "Avondale College Auditorium",
+    "city": "Auckland, New Zealand",
+    "ticketUrl": "https://indiannewslink.co.nz/?p=49586",
+    "price": "",
+    "status": "past",
+    "description": "Deepak's first New Zealand show, on the same bill as ventriloquist Indushree Raveendra."
   }
 ]

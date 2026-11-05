@@ -6,5 +6,7 @@ export interface Video {
   thumbnailUrl: string;
   date: string;
   description: string;
+  /** "film" = official film song videos, "performance" = covers, live shows, TV */
+  category: "film" | "performance";
   featured: boolean;
 }

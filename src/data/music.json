@@ -1,62 +1,225 @@
 [
   {
     "id": "track-001",
-    "title": "Midnight Aria",
-    "album": "Golden Hour",
-    "duration": 234,
-    "audioSrc": "/audio/midnight-aria.mp3",
-    "coverImage": "/images/music/golden-hour-cover.jpg",
-    "year": 2025,
+    "title": "Ondu Sanna Aase",
+    "album": "Krishnan Love Story",
+    "year": 2010,
+    "language": "Kannada",
+    "duration": 270,
+    "with": [
+      "Shashank"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/ondu-sanna-aase/FSIcSD1yZFQ",
     "featured": true
   },
   {
     "id": "track-002",
-    "title": "Velvet Shadows",
-    "album": "Golden Hour",
-    "duration": 198,
-    "audioSrc": "/audio/velvet-shadows.mp3",
-    "coverImage": "/images/music/golden-hour-cover.jpg",
-    "year": 2025,
-    "featured": true
+    "title": "Ele Vayasina",
+    "album": "Naduve Antaravirali",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 262,
+    "with": [
+      "Eesha Suchi",
+      "Manikanth Kadri",
+      "Ghouse Peer"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/ele-vayasina/A1g4VDBXAHo",
+    "featured": false
   },
   {
     "id": "track-003",
-    "title": "Ember & Silk",
-    "album": "Golden Hour",
+    "title": "Kanasina",
+    "album": "Srinivasa Kalyana",
+    "year": 2017,
+    "language": "Kannada",
     "duration": 267,
-    "audioSrc": "/audio/ember-and-silk.mp3",
-    "coverImage": "/images/music/golden-hour-cover.jpg",
-    "year": 2025,
+    "with": [
+      "Raghavendra Thane"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/kanasina/BhsZQCdTfGY",
     "featured": false
   },
   {
     "id": "track-004",
-    "title": "Chandelier Dreams",
-    "album": "Nocturne",
-    "duration": 312,
-    "audioSrc": "/audio/chandelier-dreams.mp3",
-    "coverImage": "/images/music/nocturne-cover.jpg",
-    "year": 2024,
+    "title": "Mouna",
+    "album": "Godhi Banna Sadharana Mykattu",
+    "year": 2016,
+    "language": "Kannada",
+    "duration": 187,
+    "with": [
+      "Charan Raj",
+      "Dhananjay Ranjan"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/mouna/KSc7eyVVcVI",
     "featured": false
   },
   {
     "id": "track-005",
-    "title": "The Last Encore",
-    "album": "Nocturne",
-    "duration": 285,
-    "audioSrc": "/audio/the-last-encore.mp3",
-    "coverImage": "/images/music/nocturne-cover.jpg",
-    "year": 2024,
+    "title": "Nenjorathil (Male)",
+    "album": "Pichaikkaran",
+    "year": 2016,
+    "language": "Tamil",
+    "duration": 254,
+    "with": [],
+    "listenUrl": "https://www.jiosaavn.com/song/nenjorathil-male/QjwefxxRQl4",
     "featured": true
   },
   {
     "id": "track-006",
-    "title": "Whisper in Gold",
-    "album": "Nocturne",
-    "duration": 210,
-    "audioSrc": "/audio/whisper-in-gold.mp3",
-    "coverImage": "/images/music/nocturne-cover.jpg",
+    "title": "Henne",
+    "album": "Ondu Motteya Kathe",
+    "year": 2017,
+    "language": "Kannada",
+    "duration": 223,
+    "with": [
+      "Midhun Mukundan",
+      "Ruhee Ahamed Asif",
+      "Keerthan Bhandary"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/henne/LxFSazNKfGI",
+    "featured": false
+  },
+  {
+    "id": "track-007",
+    "title": "Neenondu Ashcharya",
+    "album": "Gultoo",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 207,
+    "with": [
+      "Amit Anand",
+      "Eesha Suchi",
+      "Jayanth Kaikini"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/neenondu-ashcharya/XTlYVABdUUk",
+    "featured": true
+  },
+  {
+    "id": "track-008",
+    "title": "Saalaagi",
+    "album": "Gultoo",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 249,
+    "with": [
+      "Anoop Ramaswamy Kashyap",
+      "Amit Anand",
+      "Saindhavi"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/saalaagi/MQA9aSRnGl8",
+    "featured": false
+  },
+  {
+    "id": "track-009",
+    "title": "Dheemtha",
+    "album": "Katheyondu Shuruvagide",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 163,
+    "with": [
+      "Sachin Warrier",
+      "Sangeetha Ravindranath",
+      "Kiran Kaverappa",
+      "Veeresh Shivamurthy",
+      "Kavana V Vasishta"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/dheemtha/By1fZhx1cQI",
+    "featured": false
+  },
+  {
+    "id": "track-010",
+    "title": "Appi Tappi",
+    "album": "Rajaratha",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 288,
+    "with": [
+      "Anup Bhandari"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/appi-tappi/FwkIex9WQHE",
+    "featured": false
+  },
+  {
+    "id": "track-011",
+    "title": "Saago Saago",
+    "album": "Rajaratha",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 133,
+    "with": [
+      "Anup Bhandari"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/saago-saago/FCYMBTJxXVQ",
+    "featured": false
+  },
+  {
+    "id": "track-012",
+    "title": "Ragadaithi Ragadaithi",
+    "album": "Asthitva",
+    "year": 2016,
+    "language": "Kannada",
+    "duration": 292,
+    "with": [
+      "Apoorva Sridhar",
+      "Vijay Anthony"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/ragadaithi-ragadaithi/P1EHdwJBB0I",
+    "featured": false
+  },
+  {
+    "id": "track-013",
+    "title": "Modamodalaagiye",
+    "album": "Sankashta Kara Ganapathi",
+    "year": 2018,
+    "language": "Kannada",
+    "duration": 241,
+    "with": [
+      "Eesha Suchi"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/modamodalaagiye/BTIPBjZ5cmk",
+    "featured": false
+  },
+  {
+    "id": "track-014",
+    "title": "Kreyologix Engineers",
+    "album": "Switch { case n:",
     "year": 2024,
+    "language": "Kannada",
+    "duration": 223,
+    "with": [
+      "Chethan Shetty",
+      "Bruthuva Caleb",
+      "Chandan Shetty"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/kreyologix-engineers-from-switch-%7b-case-n/EiRYXz9gcl8",
+    "featured": false
+  },
+  {
+    "id": "track-015",
+    "title": "Mudhal Mazhai Kaalam",
+    "album": "Ainthu Ainthu Ainthu",
+    "year": 2013,
+    "language": "Tamil",
+    "duration": 268,
+    "with": [
+      "Simon K. King",
+      "Deepak Doddera ft. Bharath"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/mudhal-mazhai-kaalam/AzwoYjVFTXU",
+    "featured": false
+  },
+  {
+    "id": "track-016",
+    "title": "Saddillade",
+    "album": "Kaal Kg Preethi",
+    "year": 2017,
+    "language": "Kannada",
+    "duration": 237,
+    "with": [
+      "Yograj Bhat"
+    ],
+    "listenUrl": "https://www.jiosaavn.com/song/saddillade/EwFGaDBkbkM",
     "featured": false
   }
 ]
